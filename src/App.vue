@@ -2,6 +2,7 @@
 import { ref } from 'vue'
 import MergePanel from './components/MergePanel.vue'
 import SplitPanel from './components/SplitPanel.vue'
+import AffiliateSection from './components/AffiliateSection.vue'
 
 const activeTab = ref<'merge' | 'split'>('merge')
 </script>
@@ -56,6 +57,9 @@ const activeTab = ref<'merge' | 'split'>('merge')
           <SplitPanel v-else />
         </div>
       </div>
+
+      <!-- Affiliate Section -->
+      <AffiliateSection />
     </main>
 
     <!-- Footer -->

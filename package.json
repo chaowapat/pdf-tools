@@ -8,6 +8,8 @@
     "build": "vite build",
     "build:check": "vue-tsc && vite build",
     "preview": "vite preview",
+    "deploy": "npm run build && npx wrangler pages deploy dist --project-name=pdf-tools",
+    "deploy:sh": "bash deploy.sh",
     "test": "vitest",
     "test:ui": "vitest --ui",
     "test:run": "vitest run",
